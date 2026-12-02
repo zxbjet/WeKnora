@@ -63,3 +63,7 @@ miniprogram/project.private.config.json
 
 # Locally built BrowserSkill runtime and extension bundles
 /artifacts/browserskill/
+
+# Ignore new local Markdown documents; existing tracked files remain tracked.
+# 忽略本地新增 Markdown 文档，已跟踪的文件仍保留在版本控制中。
+*.md
